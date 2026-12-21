@@ -1,4 +1,4 @@
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 RUN apk add --no-cache --update \
 	iperf3==3.22.1-r0
